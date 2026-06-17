@@ -1,0 +1,12 @@
+Comando uname -a:
+Este comando muestra informacion tecnica del sistema operativo, incluyendo el nombre del kernel, 
+la version, la arquitectura del procesador y el nombre del host de la maquina.
+
+Comando whoami:
+Este comando muestra el nombre del usuario que esta actualmente conectado y ejecutando comandos en la terminal.
+
+Por que es util conocer esta informacion al administrar un servidor:
+Conocer estos datos permite verificar que el sistema sea compatible con el software que se quiere 
+instalar, identificar la version del sistema para aplicar actualizaciones o parches de seguridad correctos,
+y saber con que usuario y permisos se esta operando, lo cual es clave para evitar errores o accesos no 
+autorizados al administrar un servidor real.

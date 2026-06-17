@@ -1,0 +1,5 @@
+1. No exponer datos personales de los usuarios en bases de datos publicas o sin proteccion.
+2. Proteger las credenciales de acceso usando contrasenas fuertes y autenticacion segura.
+3. Usar conexiones seguras (HTTPS) para que la informacion viaje cifrada entre el usuario y el servidor.
+4. Registrar los accesos al sistema para poder identificar actividades sospechosas o no autorizadas.
+5. Limitar el acceso a informacion sensible, otorgando permisos solo a las personas que realmente los necesitan.
